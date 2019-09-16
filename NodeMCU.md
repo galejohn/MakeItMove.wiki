@@ -36,6 +36,11 @@ In Files > Examples > ESP8266, select the Blink Example, and upload it.
 The onboard blue LED should start to blink. 
 
 
+## Control the NodeMCU from a mobile phone, using an Internet of Things (IoT) platform to connect them together.
+
+For this project, we'll use the Blynk platform, because it's free, easy, and has apps for both Android and iOS phones.
+
+
 
  
 

@@ -1,4 +1,4 @@
-NodeMCU blablabla
+The NodeMCU is a super-cheap (~$7) board that can control lights, motors, servos, and other stuff, and you can talk to it from your phone with WiFi! There are several ways to program NodeMCU boards - for this project, we'll use the Arduino IDE.
 
 You'll need a computer with the Arduino IDE and the CP210x Virtual Com Port Driver (VCP) installed.
 

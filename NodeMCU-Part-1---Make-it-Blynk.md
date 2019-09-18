@@ -10,11 +10,11 @@ You'll need a computer with the Arduino IDE and the CP210x Virtual Com Port Driv
 > "https://github.com/esp8266/Arduino/releases/download/2.5.2/package_esp8266com_index.json"
 > to Additional Boards Manager URLs.
 
-> _*** _
+> 
 > _Note: In NodeMCU/ESP8266 projects that you find on the internet, the URL is:_
 > _"http://arduino.esp8266.com/stable/package_esp8266com_index.json", which is always the most current stable version,_
-> _BUT we can't use that one because the district web blocking software ContentKeeper blocks it._
-> _***_
+> _BUT we can't use that link because the district web blocking software ContentKeeper blocks it._
+> 
 
 > In Tools > Board, select NodeMCU 1.0 (ESP-12E Module).
 

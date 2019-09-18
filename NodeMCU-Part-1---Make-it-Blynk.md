@@ -27,10 +27,13 @@ You'll need a computer with the Arduino IDE and the CP210x Virtual Com Port Driv
 > * CPU Frequency: "80Mhz"
 > * Erase Flash: "Only Sketch"
 
+
+***
 Connect the NodeMCU board to the computer USB port. Windows will pick a port number. 
 In Tools > Port, select a likely port number. There may be a couple of port numbers to choose from - when you choose the right one, the Arduino IDE will show a message like this: "NodeMCU 1.0 (ESP-12E Module) on COM4" in the lower right corner. (Your COM port number may be different.)
 
-Now you can make an LED blink, to test that everything is working OK so far. Upload an Example sketch:
+Now you can make an LED blink, to test that everything is working OK so far. 
+Upload an Example sketch:
 
 In Files > Examples > ESP8266, select the Blink Example, and upload it.
 The onboard blue LED should start to blink. 

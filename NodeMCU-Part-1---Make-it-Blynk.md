@@ -37,11 +37,14 @@ Upload an Example sketch:
 
 In Files > Examples > ESP8266, select the Blink Example, and upload it.
 The onboard blue LED should start to blink. 
+###Great! The NodeMCU is working, and you can make an onboard LED blink from code in the Arduino IDE.###
 
 
-## Control the NodeMCU from a mobile phone, using an Internet of Things (IoT) platform to connect them together.
+###Next, control the NodeMCU from a mobile phone###
+We're going to use an Internet of Things (IoT) platform to connect them together.
 
-For this project, we'll use the Blynk platform, because it's free, easy, and has apps for both Android and iOS phones.
+For this project, we'll use the Blynk platform, because it's free, easy, and it has apps for Android and iOS phones.
+
 
 
 

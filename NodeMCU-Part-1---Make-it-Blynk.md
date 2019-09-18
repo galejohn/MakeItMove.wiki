@@ -2,30 +2,29 @@ The NodeMCU is a super-cheap (~$7) board that can control lights, motors, servos
 
 You'll need a computer with the Arduino IDE and the CP210x Virtual Com Port Driver (VCP) installed. Someone with Admin privileges will do this:
 
-> [Arduino IDE](https://www.arduino.cc/en/Main/Software)
+> Install [Arduino IDE](https://www.arduino.cc/en/Main/Software)
 
-> [CP210x VCP Driver](https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers)
-
-> In the Arduino IDE, go to File > Preferences, and add:
-> "http://arduino.esp8266.com/stable/package_esp8266com_index.json"
-> to Additional Boards Manager URLs.
-
-> _Note: If that link doesn't work, you can use:_
-> _"https://github.com/esp8266/Arduino/releases/download/2.5.2/package_esp8266com_index.json"
-
-> In Tools > Board, select NodeMCU 1.0 (ESP-12E Module).
-
-> In Tools select:
-> * Upload Speed: "921600"
-> * CPU Frequency: "80Mhz"
-> * Flash Size : "4M (3M SPIFFS)"
-> * Debug Port : "Disabled"
-> * Debug Level: "None"
-> * IWIP Variant: "V2 Lower Memory"
-> * Erase Flash: "Only Sketch"
-
+> Install [CP210x VCP Driver](https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers)
 
 ***
+In the Arduino IDE, go to File > Preferences, and add:
+"http://arduino.esp8266.com/stable/package_esp8266com_index.json"
+to Additional Boards Manager URLs.
+
+Note: If that link doesn't work, you can use:_
+"https://github.com/esp8266/Arduino/releases/download/2.5.2/package_esp8266com_index.json"
+
+In Tools > Board, select NodeMCU 1.0 (ESP-12E Module).
+
+In Tools select:
+Upload Speed: "921600"
+CPU Frequency: "80Mhz"
+Flash Size : "4M (3M SPIFFS)"
+Debug Port : "Disabled"
+Debug Level: "None"
+IWIP Variant: "V2 Lower Memory"
+Erase Flash: "Only Sketch"
+
 Connect the NodeMCU board to the computer USB port. Windows will pick a port number. 
 In Tools > Port, select a likely port number. There may be a couple of port numbers to choose from - when you choose the right one, the Arduino IDE will show a message like this: "NodeMCU 1.0 (ESP-12E Module) on COM4" in the lower right corner. (Your COM port number may be different.)
 
@@ -64,6 +63,8 @@ For each button:
 
 Next, on your computer, follow these steps to install the Blynk libraries for the Arduino IDE:
 [help.blynk.cc/en/articles/512105-how-to-install-blynk-library-for-arduino](http://help.blynk.cc/en/articles/512105-how-to-install-blynk-library-for-arduino)
+
+
 
 
 

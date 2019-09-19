@@ -1,4 +1,4 @@
-The NodeMCU is a super-cheap (~$7) board that can control lights, motors, servos, and other stuff, and you can talk to it from your phone with WiFi! 
+The [NodeMCU](https://www.amazon.com/Makerfocus-ESP8266-ESP-12E-Internet-Development/dp/B01IK9GEQG) is a super-cheap (~$7) board that can control lights, motors, servos, and other stuff, and you can talk to it from your phone with WiFi! 
 
 There are several ways to program NodeMCU boards - for this project, we'll use the Arduino IDE.
 
@@ -62,7 +62,7 @@ For each button:
 
 1. Tap the button. This will open button settings.
 
-1. Give a name to the button. I'm giving mine boring temporary names "D0", "D1", "D2", and "D3" (since I can go back later and edit the control panel, when I've hooked up something).
+1. Give a name to the button. I'm giving mine boring temporary names "D0", "D1", "D2", and "D3" (since I can go back later and edit the names).
 
 1. Select a pin. Here I have selected "D0" because I will connect a wire to digital output pin D0 on the board.
 
